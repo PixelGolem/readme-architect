@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 180" width="880" height="180" role="img" aria-label="readme-architect — Anti-Slop README Designer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.18"/>
+    </pattern>
+  </defs>
+  <rect width="880" height="180" rx="14" fill="url(#bg)"/>
+  <rect width="880" height="180" rx="14" fill="url(#dots)"/>
+  <rect x="40" y="34" width="290" height="24" rx="12" fill="#ffffff" fill-opacity="0.14"/>
+  <text x="54" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.2" fill="#a7f3d0">ANTI-SLOP README DESIGNER · AGENT SKILL</text>
+  <text x="40" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="40" font-weight="800" fill="#f8fafc">readme-architect</text>
+  <text x="40" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="500" fill="#e0f2fe">Design, redesign, and audit colorful animated GitHub READMEs — for Antigravity, Claude Code, Codex, and Cursor.</text>
+</svg>

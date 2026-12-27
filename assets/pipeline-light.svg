@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 132" width="880" height="132" role="img" aria-label="7-Step Workflow with Live Preview Signpost and Direct Delivery">
+  <style>
+    .flow { stroke-dasharray: 6 4; animation: dash 1.8s linear infinite; }
+    @keyframes dash { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -20; } }
+  </style>
+  <rect width="880" height="132" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">
+    <rect x="18" y="28" width="86" height="36" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+    <text x="61" y="50" fill="#1d4ed8">1. Check</text>
+    <text x="113" y="50" fill="#64748b">→</text>
+    <rect x="122" y="28" width="82" height="36" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+    <text x="163" y="50" fill="#1d4ed8">2. Scan</text>
+    <text x="213" y="50" fill="#64748b">→</text>
+    <rect x="222" y="28" width="96" height="36" rx="7" fill="#dbeafe" stroke="#2563eb" stroke-width="1.2"/>
+    <text x="270" y="50" fill="#1d4ed8">3. Visual Qs</text>
+    <text x="327" y="50" fill="#64748b">→</text>
+    <rect x="336" y="28" width="138" height="36" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="405" y="50" fill="#b45309">4. 4 Animated</text>
+    <text x="483" y="50" fill="#64748b">→</text>
+    <rect x="492" y="28" width="82" height="36" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="533" y="50" fill="#b45309">5. Gate</text>
+    <text x="583" y="50" fill="#64748b">→</text>
+    <rect x="592" y="28" width="124" height="36" rx="7" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+    <text x="654" y="50" fill="#b45309">6. Preview + Pick</text>
+    <text x="725" y="50" fill="#64748b">→</text>
+    <rect x="734" y="28" width="128" height="36" rx="7" fill="#d1fae5" stroke="#059669" stroke-width="1.2"/>
+    <text x="798" y="50" fill="#047857">7. Write &amp; Lint</text>
+  </g>
+  <path class="flow" d="M654 64 V96 H405 V70" fill="none" stroke="#d97706" stroke-width="2"/>
+  <polygon points="405,64 400,73 410,73" fill="#d97706"/>
+  <rect x="454" y="85" width="150" height="22" rx="11" fill="#fef3c7" stroke="#d97706" stroke-width="1"/>
+  <text x="529" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" text-anchor="middle" fill="#b45309">Inline feedback loop</text>
+</svg>
